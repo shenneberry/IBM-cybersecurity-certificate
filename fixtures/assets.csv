@@ -1,0 +1,6 @@
+asset_id,name,zone,classification,mfa_status,backup_status,patch_status
+A01,Public Catalog,public,public,n/a,daily,verified
+A02,Archive API,service,internal,enabled,daily,unknown
+A03,Raw Media Store,private,restricted,enabled,daily,verified
+A04,Admin Workstation,admin,restricted,unknown,unknown,overdue
+A05,Log Collector,security,internal,enabled,daily,verified

@@ -1,0 +1,5 @@
+finding_id,asset_id,observation,confidence,exposure
+F01,A04,patch overdue,high,admin zone
+F02,A02,MFA evidence incomplete,medium,service zone
+F03,A01,missing restrictive response header,high,public zone
+F04,A03,restore test evidence older than 30 days,high,private zone

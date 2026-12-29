@@ -1,0 +1,6 @@
+timestamp_utc,source_zone,dest_zone,source_ip,dest_ip,dest_port,decision,bytes
+2026-11-01T01:02:10Z,admin,service,192.0.2.12,203.0.113.21,443,allow,620
+2026-11-01T02:01:13Z,public,service,198.51.100.77,203.0.113.21,443,allow,840
+2026-11-01T02:03:00Z,guest,admin,198.51.100.81,192.0.2.12,22,deny,0
+2026-11-01T02:05:00Z,public,public,198.51.100.81,203.0.113.30,443,allow,1240
+2026-11-01T03:03:14Z,service,private,192.0.2.22,203.0.113.40,443,allow,438
